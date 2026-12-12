@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Progress | LiftLog</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <a class="skip" href="#main">Skip to Main Content</a>
+
+    <header>
+        <h1>LiftLog</h1>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="workout.html">Workout</a></li>
+                <li><a href="progress.html" aria-current="page">Progress</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section class="welcome">
+            <h2>Your Progress.</h2>
+            
+        </section>
+
+        <section class="chart-container">
+            <h2>Strength Progress</h2>
+
+            <label for="exercise-select">Select Exercise:</label>
+            <select id="exercise-select"></select>
+
+            <canvas id="progress-chart"
+                role="img"
+                aria-label="Weight lifted over time"
+                aria-describedby="chart-description">
+            </canvas>
+
+            <p id="chart-description" aria-live="polite"></p>
+        </section>
+
+        <section class="recent">
+            <h2>Workout History</h2>
+            <div id="workout-history"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 LiftLog</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="js/progress.js"></script>
+</body>
+</html>

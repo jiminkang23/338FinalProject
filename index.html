@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workout Tracker</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <a class="skip" href="#main">Skip to Main Content</a>
+
+    <header>
+        <h1>LiftLog</h1>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="workout.html">Workout</a></li>
+                <li><a href="progress.html">Progress</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section class="welcome">
+            <h2>Welcome back.</h2>
+            
+        </section>
+
+        <section class="stats">
+            <h2>Weekly Summary</h2>
+
+            <div class="stat-card">
+                <h3>Workouts</h3>
+                <p id="workout-count">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Total Sets</h3>
+                <p id="set-count">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Personal Records</h3>
+                <p id="pr-count">0</p>
+            </div>
+        </section>
+
+        <a class="start-workout" href="workout.html">
+            Start a Workout
+        </a>
+
+        <section class="recent">
+            <h2>Recent Workouts</h2>
+            <div id="recent-workouts">
+                <p>No workouts logged yet.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 LiftLog</p>
+    </footer>
+
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

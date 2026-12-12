@@ -1,0 +1,277 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #f5f5ef;
+    color: #26352c;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+.skip {
+    position: absolute;
+    top: -100px;
+    left: 10px;
+    background: white;
+    color: #26352c;
+    padding: 12px;
+    z-index: 100;
+}
+
+.skip:focus {
+    top: 10px;
+}
+
+header {
+    background-color: #263d30;
+    color: white;
+    padding: 20px 6%;
+}
+
+header h1 {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    list-style: none;
+    padding: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding-bottom: 5px;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+    border-bottom: 3px solid #c3d9b5;
+}
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+.welcome {
+    background-color: #dce8d5;
+    border-radius: 20px;
+    padding: 35px;
+    margin-bottom: 30px;
+}
+
+.welcome h2 {
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.welcome p {
+    font-size: 18px;
+    margin-top: 8px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+    margin-bottom: 30px;
+}
+
+.stats h2 {
+    grid-column: 1 / -1;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.stat-card {
+    background-color: white;
+    border: 1px solid #dce3d9;
+    border-radius: 16px;
+    padding: 25px;
+}
+
+.stat-card h3 {
+    font-size: 16px;
+    font-weight: normal;
+}
+
+.stat-card p {
+    font-size: 38px;
+    font-weight: bold;
+    color: #365b42;
+}
+
+.start-workout,
+button {
+    display: inline-block;
+    background-color: #365b42;
+    color: white;
+    padding: 14px 24px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.start-workout:hover,
+button:hover {
+    background-color: #263d30;
+}
+
+.recent {
+    margin-top: 35px;
+}
+
+.recent h2 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+#recent-workouts {
+    background-color: white;
+    padding: 25px;
+    border-radius: 16px;
+}
+
+.workout-entry {
+    padding: 18px 0;
+    border-bottom: 1px solid #dce3d9;
+}
+
+.workout-entry:last-child {
+    border-bottom: none;
+}
+
+.workout-entry h3 {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 16px;
+    max-width: 700px;
+    margin: 30px auto;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+input,
+select,
+textarea {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #89998c;
+    border-radius: 8px;
+    background-color: #fafbf8;
+    color: #26352c;
+    font: inherit;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+form button {
+    width: 100%;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #ad6828;
+    outline-offset: 4px;
+}
+
+footer {
+    text-align: center;
+    background-color: #263d30;
+    color: white;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+@media screen and (min-width: 600px) {
+    .stats {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Desktop */
+@media screen and (min-width: 900px) {
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    header h1 {
+        margin-bottom: 0;
+    }
+
+    .welcome {
+        padding: 50px;
+    }
+
+    .welcome h2 {
+        font-size: 44px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none;
+        transition: none;
+        scroll-behavior: auto;
+    }
+}
+
+.chart-container {
+    background-color: white;
+    border-radius: 16px;
+    padding: 25px;
+    margin-bottom: 30px;
+}
+
+.chart-container h2 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+#workout-history {
+    background-color: white;
+    border-radius: 16px;
+    padding: 25px;
+}
+
+#chart-description {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+canvas {
+    max-width: 100%;
+}
